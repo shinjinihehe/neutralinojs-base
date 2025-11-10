@@ -1,0 +1,32 @@
+{
+  "applicationId": "js.neutralino.zero",
+  "version": "1.0.0",
+  "defaultMode": "window",
+  "documentRoot": "/out/",
+  "url": "/",
+  "enableServer": true,
+  "enableNativeAPI": true,
+  "nativeAllowList": [
+    "app.*"
+  ],
+  "modes": {
+    "window": {
+      "title": "myapp",
+      "width": 1200,
+      "height": 800,
+      "minWidth": 400,
+      "minHeight": 200,
+      "icon": "/out/favicon.ico",
+      "enableInspector": true,
+      "exitProcessOnClose": true
+    }
+  },
+  "cli": {
+    "binaryName": "myapp",
+    "resourcesPath": "/out/",
+    "extensionsPath": "/extensions/",
+    "clientLibrary": "/out/neutralino.js",
+    "binaryVersion": "6.3.0",
+    "clientVersion": "6.3.0"
+  }
+}

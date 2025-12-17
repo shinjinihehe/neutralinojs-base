@@ -1,5 +1,3 @@
-# Simple Workflow: Next.js to Desktop App
-
 ## 🎯 Goal
 Replace the `out` folder and generate a Windows .exe (and other platform executables).
 
